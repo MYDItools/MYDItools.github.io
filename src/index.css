@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 200 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 15% 15%;
+
+    --primary: 188 95% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 186 100% 94%;
+    --secondary-foreground: 188 95% 25%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 200 8% 46%;
+
+    --accent: 24 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 188 95% 36%;
+
+    --radius: 0.5rem;
+    
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(188 95% 36%), hsl(188 95% 46%));
+    --gradient-hero: linear-gradient(135deg, hsl(188 95% 36%) 0%, hsl(188 95% 46%) 50%, hsl(24 100% 50%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(186 100% 98%));
+    
+    --shadow-sm: 0 1px 2px 0 hsl(200 15% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(200 15% 15% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(200 15% 15% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(200 15% 15% / 0.1);
+    
+    --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 200 25% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 200 25% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 200 25% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 188 95% 46%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 25% 15%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 200 25% 15%;
+    --muted-foreground: 200 8% 65%;
+
+    --accent: 24 100% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 25% 20%;
+    --input: 200 25% 20%;
+    --ring: 188 95% 46%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(188 95% 46%), hsl(188 95% 56%));
+    --gradient-hero: linear-gradient(135deg, hsl(188 95% 36%) 0%, hsl(188 95% 46%) 50%, hsl(24 100% 50%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(200 25% 10%), hsl(200 25% 12%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
